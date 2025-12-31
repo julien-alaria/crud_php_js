@@ -1,0 +1,11 @@
+# Activer la réécriture d'URL
+RewriteEngine On
+
+# Rediriger la racine vers login.php
+RewriteRule ^$ login.php [L]
+
+# Supprimer l'extension .php pour toutes les URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-zA-Z0-9_-]+)$ $1.php [L]
+
