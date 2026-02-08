@@ -11,7 +11,7 @@ if (!isset($_SESSION['csrf_token'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="<?= $_SESSION['csrf_token'] ?>">
     <link rel="stylesheet" href="assets/style.css">
-    <title>Login_page</title>
+    <title>Login_page_test</title>
 </head>
 <body>
     <h1>Connexion</h1>
